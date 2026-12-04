@@ -1,0 +1,39 @@
+# AWS credentials - NEVER commit these
+.aws/
+credentials
+config
+*.pem
+*.key
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Node (in case it's used for scripts)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
